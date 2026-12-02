@@ -1,0 +1,13 @@
+{
+  "name": "my-skills",
+  "owner": {
+    "name": "my-skills maintainers"
+  },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": "./",
+      "description": "A portable collection of agent skills."
+    }
+  ]
+}
